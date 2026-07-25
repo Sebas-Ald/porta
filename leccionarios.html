@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;">
+  <title>Leccionarios | Portafolio Digital - Sociología | UCE</title>
+  <meta name="description" content="Registro cronológico de lecciones">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Hojas de estilo del proyecto -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- LOADER INICIAL -->
+  <!-- ========================================================= -->
+  <div class="loader-screen" id="loaderScreen">
+    <div class="loader-ring"></div>
+    <p>CÁTEDRA DE SOCIOLOGÍA · UCE</p>
+  </div>
+
+  <div class="app-wrapper">
+
+    <!-- ========================================================= -->
+    <!-- OVERLAY MENÚ MÓVIL -->
+    <!-- ========================================================= -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ========================================================= -->
+    <!-- MENÚ LATERAL -->
+    <!-- ========================================================= -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="hero-logo-circle"><img src="Logo UCE.png" alt="Escudo Universidad Central del Ecuador"></div>
+        <div class="sidebar-title">
+          <strong>Sociología</strong>
+          Facultad de Ciencias Médicas
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Cerrar menú">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html" data-page="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="diarios.html" data-page="diarios.html"><i class="fa-solid fa-book"></i> Diarios de Clase</a>
+        <a href="pae.html" data-page="pae.html"><i class="fa-solid fa-notes-medical"></i> PAE</a>
+        <a href="examen.html" data-page="examen.html"><i class="fa-solid fa-graduation-cap"></i> Examen</a>
+        <a href="clases.html" data-page="clases.html"><i class="fa-solid fa-video"></i> Clases Grabadas</a>
+        <a href="leccionarios.html" data-page="leccionarios.html"><i class="fa-solid fa-book-open"></i> Leccionarios</a>
+        <a href="syllabus.html" data-page="syllabus.html"><i class="fa-solid fa-file-signature"></i> Recepción del Syllabus</a>
+        <a href="tutorias.html" data-page="tutorias.html"><i class="fa-solid fa-chalkboard-user"></i> Tutorías</a>
+        <a href="autoevaluaciones.html" data-page="autoevaluaciones.html"><i class="fa-solid fa-star-half-stroke"></i> Autoevaluaciones</a>
+        <a href="descargas.html" data-page="descargas.html"><i class="fa-solid fa-download"></i> Descargas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+
+      </div>
+    </aside>
+
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ========================================================= -->
+    <div class="main-content">
+
+      <!-- ========================================================= -->
+      <!-- ENCABEZADO / TOPBAR -->
+      <!-- ========================================================= -->
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <span class="topbar-title">Portafolio Digital <span>· Sociología</span></span>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Buscar en el portafolio...">
+        </div>
+        <div id="searchResults"></div>
+      </header>
+
+      <!-- ========================================================= -->
+      <!-- BREADCRUMBS -->
+      <!-- ========================================================= -->
+      <nav class="breadcrumbs">
+        <a href="index.html">Inicio</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">Leccionarios</span>
+      </nav>
+
+      <!-- ========================================================= -->
+      <!-- ENCABEZADO DE PÁGINA -->
+      <!-- ========================================================= -->
+      <section class="page-header reveal">
+        <div class="icon-badge"><i class="fa-solid fa-book-open"></i></div>
+        <div>
+          <h1>Leccionarios</h1>
+          <p>Registro de los contenidos abordados en cada lección</p>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- CONTENIDO ESPECÍFICO DE LA PÁGINA -->
+      <!-- ========================================================= -->
+      <section class="section">
+        <div class="grid grid-2">
+          <div class="card doc-card reveal">
+            <div class="doc-card-top">
+              <div class="file-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div><h4>Leccionario N.° 1</h4></div>
+            </div>
+            <div class="doc-meta"><i class="fa-solid fa-calendar"></i> ABRIL - MAYO</div>
+            <div class="doc-actions"><a href="https://drive.google.com/file/d/1Fwu4jW6jrULPWGcv1nwfCxGDwFrrOhB9/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+        </div>
+                  <div class="card doc-card reveal">
+            <div class="doc-card-top">
+              <div class="file-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div><h4>Leccionario N.° 2</h4></div>
+            </div>
+            <div class="doc-meta"><i class="fa-solid fa-calendar"></i> MAYO - JUNIO</div>
+            <div class="doc-actions"><a href="https://drive.google.com/file/d/1sZ8NSr_mTh_G-X74No3HSwiavtYEEZUP/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+        </div>
+                  <div class="card doc-card reveal">
+            <div class="doc-card-top">
+              <div class="file-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div><h4>Leccionario N.° 3</h4></div>
+            </div>
+            <div class="doc-meta"><i class="fa-solid fa-calendar"></i> JUNIO - JULIO</div>
+            <div class="doc-actions"><a href="https://drive.google.com/file/d/1vSfCpyMRuYSI_1g7UZW1FIaffGRq1suV/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+        </div>
+                  <div class="card doc-card reveal">
+            <div class="doc-card-top">
+              <div class="file-icon"><i class="fa-solid fa-book-open"></i></div>
+              <div><h4>Leccionario N.° 4</h4></div>
+            </div>
+            <div class="doc-meta"><i class="fa-solid fa-calendar"></i> JULIO - AGOSTO</div>
+            <div class="doc-actions"><a href="https://drive.google.com/file/d/1W6_QhI8lZj0UxMWqoMWJt1jk1p_pqkaF/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+        </div>
+
+      </section>
+
+<!-- ========================================================= -->
+<!-- FOOTER -->
+<!-- ========================================================= -->
+<footer class="site-footer">
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <div class="sidebar-logo">
+                <img src="Logo Enfermeria.jpg" alt="Logo Universidad Central del Ecuador" class="footer-logo"> 
+            </div>
+            <div>
+              <h4>Universidad Central del Ecuador</h4>
+              <p>Facultad de Ciencias Médicas</p>
+              <p>Carrera de Enfermería</p>
+              <p>Cátedra de Sociología</p>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Navegación</h5>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Síguenos</h5>
+            <div class="social-icons">
+              <a href="#" aria-label="Facebook" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="Sitio web" target="_blank" rel="noopener"><i class="fa-solid fa-globe"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          &copy; <span id="currentYear"></span> Universidad Central del Ecuador - Facultad de Ciencias Médicas UCE - Carrera de Enfermería. Todos los derechos reservados.
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <!-- ========================================================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPTS -->
+  <!-- ========================================================= -->
+  <script src="menu.js"></script>
+  <script src="search.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

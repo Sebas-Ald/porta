@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://www.gstatic.com; style-src-elem 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;">
+  
+  <title>Inicio | Portafolio Digital - Cátedra de Sociología | UCE</title>
+  <meta name="description" content="Portafolio Digital de la Cátedra de Sociología - Facultad de Ciencias Médicas - Carrera de Enfermería - Universidad Central del Ecuador">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Hojas de estilo del proyecto -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- LOADER INICIAL -->
+  <!-- ========================================================= -->
+  <div class="loader-screen" id="loaderScreen">
+    <div class="loader-ring"></div>
+    <p>CÁTEDRA DE SOCIOLOGÍA · UCE</p>
+  </div>
+
+  <div class="app-wrapper">
+
+    <!-- ========================================================= -->
+    <!-- OVERLAY MENÚ MÓVIL -->
+    <!-- ========================================================= -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ========================================================= -->
+    <!-- MENÚ LATERAL -->
+    <!-- ========================================================= -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+       <div class="hero-logo-circle"><img src="Logo UCE.png" alt="Escudo Universidad Central del Ecuador"></div>
+        <div class="sidebar-title">
+          <strong>Sociología</strong>
+          Facultad de Ciencias Médicas
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Cerrar menú">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html" data-page="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="diarios.html" data-page="diarios.html"><i class="fa-solid fa-book"></i> Diarios de Clase</a>
+        <a href="pae.html" data-page="pae.html"><i class="fa-solid fa-notes-medical"></i> PAE</a>
+        <a href="examen.html" data-page="examen.html"><i class="fa-solid fa-graduation-cap"></i> Examen</a>
+        <a href="clases.html" data-page="clases.html"><i class="fa-solid fa-video"></i> Clases Grabadas</a>
+        <a href="leccionarios.html" data-page="leccionarios.html"><i class="fa-solid fa-book-open"></i> Leccionarios</a>
+        <a href="syllabus.html" data-page="syllabus.html"><i class="fa-solid fa-file-signature"></i> Recepción del Syllabus</a>
+        <a href="tutorias.html" data-page="tutorias.html"><i class="fa-solid fa-chalkboard-user"></i> Tutorías</a>
+        <a href="autoevaluaciones.html" data-page="autoevaluaciones.html"><i class="fa-solid fa-star-half-stroke"></i> Autoevaluaciones</a>
+        <a href="descargas.html" data-page="descargas.html"><i class="fa-solid fa-download"></i> Descargas</a>
+      </nav>
+
+    </aside>
+
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ========================================================= -->
+    <div class="main-content">
+
+      <!-- ========================================================= -->
+      <!-- ENCABEZADO / TOPBAR -->
+      <!-- ========================================================= -->
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <span class="topbar-title">Portafolio Digital <span>· Sociología</span></span>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Buscar en el portafolio...">
+        </div>
+        <div id="searchResults"></div>
+      </header>
+
+      <!-- ========================================================= -->
+      <!-- HERO / BANNER PRINCIPAL -->
+      <!-- ========================================================= -->
+      <section class="hero">
+        <span class="hero-decor d1"></span>
+        <span class="hero-decor d2"></span>
+        <span class="hero-decor d3"></span>
+
+        <div class="hero-content">
+          <div class="hero-logos">
+            <div class="hero-logo-circle"><img src="Logo Facultad.jpg" alt="Escudo Universidad Central del Ecuador"></div>
+             <div class="hero-logo-circle"><img src="Logo Enfermeria.jpg" alt="Escudo Universidad Central del Ecuador"></div>
+          </div>
+
+          <span class="hero-eyebrow">Portafolio Digital Académico</span>
+          <h1>Cátedra de <span>Sociología</span></h1>
+          <p class="subtitle">Universidad Central del Ecuador · Facultad de Ciencias Médicas · Carrera de Enfermería</p>
+
+          <div class="hero-meta">
+            <span class="hero-tag"><i class="fa-solid fa-users"></i> Paralelo: Enfermería - 2do Semestre</span>
+            <span class="hero-tag"><i class="fa-solid fa-user-tie"></i> Docente: Jeaneth García</span>
+            <span class="hero-tag"><i class="fa-solid fa-calendar-days"></i> Periodo Académico 2026-2026</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="diarios.html" class="btn btn-primary"><i class="fa-solid fa-folder-open"></i> Ver Portafolios</a>
+            <a href="descargas.html" class="btn btn-outline"><i class="fa-solid fa-download"></i> Descargas</a>
+          </div>
+        </div>
+
+        <a href="#que-es" class="scroll-down" aria-label="Desplazarse hacia abajo">
+          <i class="fa-solid fa-chevron-down"></i>
+        </a>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- ¿QUÉ ES LA SOCIOLOGÍA? -->
+      <!-- ========================================================= -->
+      <section class="section" id="que-es">
+        <div class="section-head reveal">
+          <span class="eyebrow">Fundamentos</span>
+          <h2>¿Qué es la Sociología?</h2>
+        </div>
+        <div class="text-block reveal">
+          <p>
+            La Sociología es la ciencia social que estudia la estructura, el funcionamiento y la
+            transformación de las sociedades humanas, analizando las relaciones entre los individuos,
+            los grupos, las instituciones y la cultura en la que se desenvuelven.
+          </p>
+          <p>
+            A través de la observación, el análisis crítico y la investigación, la Sociología permite
+            comprender fenómenos como la desigualdad, la salud pública, las dinámicas familiares y
+            comunitarias, y los procesos de cambio social que afectan directamente el bienestar de las
+            poblaciones.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- IMPORTANCIA DEL ESTUDIO DE LA SOCIOLOGÍA -->
+      <!-- ========================================================= -->
+      <section class="section section-alt">
+        <div class="section-head reveal">
+          <span class="eyebrow">Relevancia académica</span>
+          <h2>¿Por qué es importante el estudio de la Sociología?</h2>
+        </div>
+        <div class="text-block reveal">
+          <p>
+            Estudiar Sociología permite a los futuros profesionales de la salud comprender el contexto
+            social en el que viven sus pacientes, identificando factores como la cultura, la economía,
+            la familia y el entorno comunitario que influyen directamente en el proceso salud-enfermedad.
+          </p>
+          <p>
+            Este conocimiento fortalece la capacidad de análisis crítico, fomenta la empatía y prepara al
+            estudiante para actuar con responsabilidad social, ética y sensibilidad humana frente a la
+            diversidad de realidades que enfrentará en su ejercicio profesional.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- IMPORTANCIA DE LA SOCIOLOGÍA EN LA ENFERMERÍA -->
+      <!-- ========================================================= -->
+      <section class="section">
+        <div class="section-head reveal">
+          <span class="eyebrow">Sociología aplicada</span>
+          <h2>La importancia de la Sociología en la Enfermería</h2>
+          <p>Pilares que conectan el conocimiento sociológico con la práctica del cuidado.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-hand-holding-medical"></i></div>
+            <h3>Atención Integral</h3>
+            <p>Comprender al paciente como un ser biopsicosocial, más allá del diagnóstico clínico.</p>
+          </div>
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-earth-americas"></i></div>
+            <h3>Diversidad Cultural</h3>
+            <p>Respetar y adaptar el cuidado a las creencias, costumbres y valores de cada comunidad.</p>
+          </div>
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Trabajo Comunitario</h3>
+            <p>Fortalecer la promoción de la salud desde una perspectiva colectiva y participativa.</p>
+          </div>
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Ética Profesional</h3>
+            <p>Actuar con responsabilidad social y respeto a la dignidad humana en cada intervención.</p>
+          </div>
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-heart-pulse"></i></div>
+            <h3>Salud Pública</h3>
+            <p>Analizar los determinantes sociales que impactan en la salud de las poblaciones.</p>
+          </div>
+          <div class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-comments"></i></div>
+            <h3>Comunicación Efectiva</h3>
+            <p>Construir relaciones de confianza entre el personal de salud, el paciente y su familia.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- OBJETIVO DEL PORTAFOLIO DIGITAL -->
+      <!-- ========================================================= -->
+      <section class="section section-alt">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuestra propuesta</span>
+          <h2>Objetivo del Portafolio Digital</h2>
+        </div>
+        <div class="text-block reveal">
+          <p>
+            Este Portafolio Digital tiene como objetivo centralizar, organizar y preservar de forma
+            ordenada toda la evidencia académica generada durante el desarrollo de la Cátedra de
+            Sociología, facilitando el acceso a diarios de clase, procesos de atención de enfermería,
+            trabajos, exámenes, tutorías y demás documentos del paralelo, promoviendo la transparencia,
+            la organización académica y el aprendizaje continuo.
+          </p>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- CONTENIDO DEL SITIO -->
+      <!-- ========================================================= -->
+      <section class="section">
+        <div class="section-head reveal">
+          <span class="eyebrow">Explora</span>
+          <h2>Contenido del sitio</h2>
+          <p>Todo el material académico del paralelo, organizado por categorías.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <a href="portafolios.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-folder-open"></i></div>
+            <h3>Portafolios Grupales</h3>
+            <p>Documentos organizados por grupo de trabajo.</p>
+          </a>
+          <a href="diarios.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-book"></i></div>
+            <h3>Diarios de Clase</h3>
+            <p>Registros individuales de cada estudiante.</p>
+          </a>
+          <a href="pae.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-notes-medical"></i></div>
+            <h3>PAE</h3>
+            <p>Procesos de Atención de Enfermería.</p>
+          </a>
+          <a href="pruebas.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-file-pen"></i></div>
+            <h3>Pruebas y Trabajos</h3>
+            <p>Evaluaciones y trabajos realizados en clase.</p>
+          </a>
+          <a href="examen.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Examen</h3>
+            <p>Evaluaciones finales por estudiante.</p>
+          </a>
+          <a href="clases.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-video"></i></div>
+            <h3>Clases Grabadas</h3>
+            <p>Videograbaciones de las sesiones sincrónicas.</p>
+          </a>
+          <a href="leccionarios.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3>Leccionarios</h3>
+            <p>Registro cronológico de lecciones.</p>
+          </a>
+          <a href="descargas.html" class="card info-card reveal">
+            <div class="icon"><i class="fa-solid fa-download"></i></div>
+            <h3>Descargas</h3>
+            <p>Syllabus, cronograma y formatos oficiales.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- INFORMACIÓN DEL DOCENTE -->
+      <!-- ========================================================= -->
+      <section class="section section-alt">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuestra docente</span>
+          <h2>Información del Docente</h2>
+        </div>
+        <div class="teacher-card reveal">
+          <div class="teacher-avatar"><i class="fa-solid fa-user-tie"></i></div>
+          <div>
+            <h3>Jeaneth García</h3>
+            <div class="role">Docente de la Cátedra de Sociología</div>
+            <p>Facultad de Ciencias Médicas · Carrera de Enfermería · Universidad Central del Ecuador.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- FRASE INSPIRADORA -->
+      <!-- ========================================================= -->
+      <section class="quote-banner reveal">
+        <i class="fa-solid fa-quote-left"></i>
+        <p>
+          "Cuidar no es solo tratar el cuerpo: es comprender la historia, la cultura y la sociedad
+          que habitan en cada paciente." La Sociología nos enseña a mirar más allá de la enfermedad,
+          para ejercer una Enfermería verdaderamente humana.
+        </p>
+        <span>Cátedra de Sociología · Carrera de Enfermería · UCE</span>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- FOOTER -->
+      <!-- ========================================================= -->
+      <footer class="site-footer">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="sidebar-logo">
+              <img src="Logo Enfermeria.jpg" alt="Logo Universidad Central del Ecuador" class="footer-logo"> 
+            </div>
+            <div>
+              <h4>Universidad Central del Ecuador</h4>
+              <p>Facultad de Ciencias Médicas</p>
+              <p>Carrera de Enfermería</p>
+              <p>Cátedra de Sociología</p>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Navegación</h5>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Síguenos</h5>
+            <div class="social-icons">
+              <!-- Facebook -->
+              <a href="https://www.facebook.com/F.CienciasMedicasUCE" aria-label="Facebook" target="_blank" rel="noopener">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <!-- Instagram -->
+              <a href="https://www.instagram.com/fcmedicas_uce/" aria-label="Instagram" target="_blank" rel="noopener">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <!-- YouTube -->
+              <a href="https://www.youtube.com/@f.cienciasmedicas_uce3359" aria-label="YouTube" target="_blank" rel="noopener">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+              <!-- Sitio Web -->
+              <a href="https://www.uce.edu.ec/" aria-label="Sitio web" target="_blank" rel="noopener">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          &copy; <span id="currentYear"></span> Universidad Central del Ecuador - Facultad de Ciencias Médicas UCE - Carrera de Enfermería. Todos los derechos reservados.
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <!-- ========================================================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPTS -->
+  <!-- ========================================================= -->
+  <script src="menu.js"></script>
+  <script src="search.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

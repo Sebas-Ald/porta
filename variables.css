@@ -1,0 +1,77 @@
+/* ==========================================================================
+   VARIABLES.CSS
+   Variables globales del sitio: colores institucionales, tipografía,
+   espaciados, sombras, radios y transiciones.
+   Paleta inspirada en la Facultad de Ciencias Médicas (tonos salud/clínicos)
+   con un acento cálido para dar un toque moderno y juvenil.
+   ========================================================================== */
+
+:root{
+
+  /* ---------- COLORES PRINCIPALES ---------- */
+  --color-primary: #0a7a76;        /* Verde-azulado institucional (salud)   */
+  --color-primary-dark: #065c58;   /* Variante oscura para hover            */
+  --color-primary-light: #e3f5f4;  /* Fondo suave con tono primario         */
+
+  --color-secondary: #0b3d5c;      /* Azul marino académico                 */
+  --color-secondary-dark: #082a40;
+
+  --color-accent: hsl(160, 68%, 64%);         /* Naranja cálido - acentos y CTA        */
+  --color-accent-dark: #54ccb2;
+
+  --color-danger: #e63946;
+  --color-success: #2a9d8f;
+
+  /* ---------- NEUTROS ---------- */
+  --color-white: #ffffff;
+  --color-bg: #f5f9f9;             /* Fondo general de la página             */
+  --color-bg-alt: #eef4f4;         /* Fondo alterno para secciones           */
+  --color-gray-100: #f1f3f5;
+  --color-gray-300: #dfe5e8;
+  --color-gray-500: #8a99a0;
+  --color-gray-700: #4a5a61;
+  --color-text: #1f2d33;
+  --color-text-light: #5b6b72;
+
+  /* ---------- TIPOGRAFÍA ---------- */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2rem;
+  --fs-xxl: 2.75rem;
+
+  /* ---------- ESPACIADOS ---------- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+
+  /* ---------- BORDES Y RADIOS ---------- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- SOMBRAS ---------- */
+  --shadow-sm: 0 2px 8px rgba(11, 61, 92, 0.08);
+  --shadow-md: 0 8px 24px rgba(11, 61, 92, 0.12);
+  --shadow-lg: 0 16px 40px rgba(11, 61, 92, 0.18);
+  --shadow-accent: 0 8px 20px rgba(255, 140, 66, 0.35);
+
+  /* ---------- TRANSICIONES ---------- */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---------- LAYOUT ---------- */
+  --sidebar-width: 280px;
+  --sidebar-width-collapsed: 84px;
+  --header-height: 76px;
+  --max-width: 1280px;
+}

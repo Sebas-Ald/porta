@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com;">
+  <title>Diarios de Clase | Portafolio Digital - Sociología | UCE</title>
+  <meta name="description" content="Diarios de campo elaborados por los estudiantes">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Hojas de estilo del proyecto -->
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <!-- ========================================================= -->
+  <!-- LOADER INICIAL -->
+  <!-- ========================================================= -->
+  <div class="loader-screen" id="loaderScreen">
+    <div class="loader-ring"></div>
+    <p>CÁTEDRA DE SOCIOLOGÍA · UCE</p>
+  </div>
+
+  <div class="app-wrapper">
+
+    <!-- ========================================================= -->
+    <!-- OVERLAY MENÚ MÓVIL -->
+    <!-- ========================================================= -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ========================================================= -->
+    <!-- MENÚ LATERAL -->
+    <!-- ========================================================= -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="hero-logo-circle"><img src="Logo UCE.png" alt="Escudo Universidad Central del Ecuador"></div>
+        <div class="sidebar-title">
+          <strong>Sociología</strong>
+          Facultad de Ciencias Médicas
+        </div>
+        <button class="sidebar-close" id="sidebarClose" aria-label="Cerrar menú">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html" data-page="index.html"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="diarios.html" data-page="diarios.html"><i class="fa-solid fa-book"></i> Diarios de Clase</a>
+        <a href="pae.html" data-page="pae.html"><i class="fa-solid fa-notes-medical"></i> PAE</a>
+        <a href="examen.html" data-page="examen.html"><i class="fa-solid fa-graduation-cap"></i> Examen</a>
+        <a href="clases.html" data-page="clases.html"><i class="fa-solid fa-video"></i> Clases Grabadas</a>
+        <a href="leccionarios.html" data-page="leccionarios.html"><i class="fa-solid fa-book-open"></i> Leccionarios</a>
+        <a href="syllabus.html" data-page="syllabus.html"><i class="fa-solid fa-file-signature"></i> Recepción del Syllabus</a>
+        <a href="tutorias.html" data-page="tutorias.html"><i class="fa-solid fa-chalkboard-user"></i> Tutorías</a>
+        <a href="autoevaluaciones.html" data-page="autoevaluaciones.html"><i class="fa-solid fa-star-half-stroke"></i> Autoevaluaciones</a>
+        <a href="descargas.html" data-page="descargas.html"><i class="fa-solid fa-download"></i> Descargas</a>
+      </nav>
+
+      <div class="sidebar-footer">
+      </div>
+    </aside>
+
+    <!-- ========================================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ========================================================= -->
+    <div class="main-content">
+
+      <!-- ========================================================= -->
+      <!-- ENCABEZADO / TOPBAR -->
+      <!-- ========================================================= -->
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+        <span class="topbar-title">Portafolio Digital <span>· Sociología</span></span>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Buscar en el portafolio...">
+        </div>
+        <div id="searchResults"></div>
+      </header>
+
+      <!-- ========================================================= -->
+      <!-- BREADCRUMBS -->
+      <!-- ========================================================= -->
+      <nav class="breadcrumbs">
+        <a href="index.html">Inicio</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span class="current">Diarios de Clase</span>
+      </nav>
+
+      <!-- ========================================================= -->
+      <!-- ENCABEZADO DE PÁGINA -->
+      <!-- ========================================================= -->
+      <section class="page-header reveal">
+        <div class="icon-badge"><i class="fa-solid fa-book"></i></div>
+        <div>
+          <h1>Diarios de Clase</h1>
+          <p>Registros individuales elaborados por los estudiantes, organizados por grupo</p>
+        </div>
+      </section>
+
+      <!-- ========================================================= -->
+      <!-- CONTENIDO ESPECÍFICO DE LA PÁGINA -->
+      <!-- ========================================================= -->
+      <section class="section" style="padding-top:0.5rem;">
+        <div class="tabs reveal" style="padding-left:0; padding-right:0;">
+          <button class="tab-btn active" data-tab="d-g1"><i class="fa-solid fa-people-group"></i> Grupo 1</button>
+          <button class="tab-btn" data-tab="d-g2"><i class="fa-solid fa-people-group"></i> Grupo 2</button>
+          <button class="tab-btn" data-tab="d-g3"><i class="fa-solid fa-people-group"></i> Grupo 3</button>
+          <button class="tab-btn" data-tab="d-g4"><i class="fa-solid fa-people-group"></i> Grupo 4</button>
+        </div>
+
+        <div class="tab-panel active" id="d-g1">
+          <div class="grid grid-3" style="margin-top:1.5rem;">
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>BRAVO GONZALEZ</h4><p class="doc-topic">SUSAN JIMENA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i> 1ero</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/19u4xiMDPuG-kiBlO-1Om6vyEYfBLvXCM/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>SANMARTIN BERMEO</h4><p class="doc-topic">BRITNEY NAYELI</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i> 2do</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1PsPPnMFNhswjzaU-RkzLgUeqnLMhgyHR/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>IMBAQUINGO TORRES</h4><p class="doc-topic">ALISSON GABRIELA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>3ero</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1EfAEUbNQ09g6RiVXbWENgeOfE5Kmvj-A/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>QUINTÍN LUZÓN</h4><p class="doc-topic">RONALD DANIEL</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>4to</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/19JP1pOCuRA2e5Xs6hpCCWwN0eeiHOzKD/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>BALAREZO BUSTOS</h4><p class="doc-topic">ALEX EDUARDO</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>5to</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1Lu2eU3q30o_-ycmVZKGgwAtfII3HI4eU/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>RAMIREZ ENRIQUEZ</h4><p class="doc-topic">EDWIN STEVEN</p></div>
+              </div>
+              <div class="doc-meta"><i class="fa-solid fa-calendar"></i>6to</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1su8R4y0ft1dybk_MJbkNGQ7YDiTqTY80/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+          </div>
+        </div>
+        
+        
+ <!-- ========================================================= -->
+        <div class="tab-panel" id="d-g2">
+          <div class="grid grid-2" style="margin-top:1.5rem;">
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>CHUGCHILAN TOAPANTA</h4><p class="doc-topic">FERNANDA ALEXANDRA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i> 1era</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1-dNLD8UBbt68SYEO72hqOhU5N717JZ0m/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+                        <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>JUMBO GUAICHA</h4><p class="doc-topic">YARITZA DAYANA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>2do</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1zt6ZhpbKDE14Y7upzlNETTGEBgs9-qgw/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>GUACHAMIN AÑARUMBA</h4><p class="doc-topic">LADY NICOLE</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>PENDIENTE...</div>
+
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>BERMEO GUAMAN</h4><p class="doc-topic">LESLIE DAYANARA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>PENDIENTE...</div>
+
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>FRANCO MORETA</h4><p class="doc-topic">ALEJANDRA ABIGAIL</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>PENDIENTE...</div>
+          </div>
+        </div>
+        </div>
+ <!-- ========================================================= -->
+        <div class="tab-panel" id="d-g3">
+          <div class="grid grid-2" style="margin-top:1.5rem;">
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>LLUMIQUINGA AYO</h4><p class="doc-topic">SHEYLA TATIANA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>1ero</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/12p_lLhQC7LpTM_hUlCQr1lvc0BuOEDBh/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+                       <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>TOCTAGUANO CAIZA</h4><p class="doc-topic">JHENIFER LIZETH</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>2do</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1UQFA_Du8mxRY4RzkzsAWdn8mV7z3BBYj/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>SAGÑAY BALLA</h4><p class="doc-topic">BIANCA NICOLE</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>3ero</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1yg4_ZuYOgjIjPRX_YXDUwvmlFRfyFPI-/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>ALONZO RAURA</h4><p class="doc-topic">KERLY DAYANA</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>4ta</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1orNs-SxWpmML4Nd1ckXGrsK2xuAsABUk/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>CAICEDO BAZAN</h4><p class="doc-topic">JAHELY SARAI</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>PENDIENTE...</div>
+          </div>
+          </div>
+        </div>
+
+ <!-- ========================================================= -->
+        <div class="tab-panel" id="d-g4">
+          <div class="grid grid-2" style="margin-top:1.5rem;">
+            <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>MUISIN CURAY</h4><p class="doc-topic">MAYRA MONSERRAT</p></div>
+              </div>
+              <div class="doc-meta"><i class=></i>1era</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1865zlA05Jv52EvL9SKQoIPICIU_RvTZm/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+         <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>GUAMBO AIMARA</h4><p class="doc-topic">JUAN PABLO</p></div>
+              </div>
+              <div class="doc-meta"><i class="fa-solid fa-calendar"></i>2do</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1wM39UzxMh1Dpa7Ota0LQJA5ylmxwy84e/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+         <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>PACHALA BAYAS</h4><p class="doc-topic">CRISTOFER ISRAEL</p></div>
+              </div>
+              <div class="doc-meta"><i class="fa-solid fa-calendar"></i>3ero</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1RjEKQyyDT5mFxASEd6zhOdsie3g_mof4/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+         <div class="card doc-card reveal">
+              <div class="doc-card-top">
+                <div class="file-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                <div><h4>GUAMBO AIMARA</h4><p class="doc-topic">JUAN PABLO</p></div>
+              </div>
+              <div class="doc-meta"><i class="fa-solid fa-calendar"></i>2do</div>
+              <div class="doc-actions"><a href="https://drive.google.com/file/d/1ehNLEUJRsTakJvIoRcgqbVqrsKOPecAu/view" target="_blank" class="btn btn-secondary btn-sm btn-block">Ver PDF</a></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+<!-- ========================================================= -->
+<!-- FOOTER -->
+<!-- ========================================================= -->
+<footer class="site-footer">
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <div class="sidebar-logo">
+                <img src="Logo Enfermeria.jpg" alt="Logo Universidad Central del Ecuador" class="footer-logo"> 
+            </div>
+            <div>
+              <h4>Universidad Central del Ecuador</h4>
+              <p>Facultad de Ciencias Médicas</p>
+              <p>Carrera de Enfermería</p>
+              <p>Cátedra de Sociología</p>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h5>Navegación</h5>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h5>Síguenos</h5>
+    <div class="social-icons">
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/F.CienciasMedicasUCE"
+           aria-label="Facebook"
+           target="_blank"
+           rel="noopener">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/fcmedicas_uce/"
+           aria-label="Instagram"
+           target="_blank"
+           rel="noopener">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@f.cienciasmedicas_uce3359"
+           aria-label="YouTube"
+           target="_blank"
+           rel="noopener">
+            <i class="fa-brands fa-youtube"></i>
+        </a>
+
+        <!-- Sitio Web -->
+        <a href="https://www.uce.edu.ec/"
+           aria-label="Sitio web"
+           target="_blank"
+           rel="noopener">
+            <i class="fa-solid fa-globe"></i>
+        </a>
+</div>
+    </div>
+</div>
+
+        <div class="footer-bottom">
+          &copy; <span id="currentYear"></span> Universidad Central del Ecuador - Facultad de Ciencias Médicas UCE - Carrera de Enfermería. Todos los derechos reservados.
+        </div>
+      </footer>
+    </div>
+  </div>
+  <!-- ========================================================= -->
+  <!-- BOTÓN VOLVER ARRIBA -->
+  <!-- ========================================================= -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPTS -->
+  <!-- ========================================================= -->
+  <script src="menu.js"></script>
+  <script src="search.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
